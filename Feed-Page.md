@@ -11,3 +11,7 @@
 - The server awaits client requests for specific realms (sections, courses, etc.)
 - Upon receiving a request, if the realms requested aren't cached, the server will get the data it needs from the API(s) and caches it temporarily (cache age must be discussed more)
 - The server can use this cache for further requests for the same data
+
+# Permissions
+
+- Verified users (CA, Professors) should be able to add homeworks/update sections and courses
