@@ -17,4 +17,4 @@
 
 # Permissions
 
-- Verified users (CA, Professors) should be able to add homeworks/update sections and courses
+- Verified users (CA, Professors) should be able to add homeworks/update sections and courses, creating items to display on the user's feed
