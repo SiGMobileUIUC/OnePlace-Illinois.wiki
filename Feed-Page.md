@@ -1,5 +1,7 @@
 # User Interface
 
+- The feed page displays recent actions to a user's subscribed sections. These actions may include homework assignments that were added, updated, or deleted, or a new lecture posted on Wednesday at 8:00am.
+
 # Client
 
 - Client sends request to server for data it needs (sections + courses)
